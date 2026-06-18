@@ -1,0 +1,3 @@
+[submodule "FTServo_Python"]
+	path = FTServo_Python
+	url = git@github.com:ftservo/FTServo_Python.git
